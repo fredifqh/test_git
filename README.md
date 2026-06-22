@@ -1,2 +1,2 @@
 # test_git
-test demo for git
+Test demo for git
